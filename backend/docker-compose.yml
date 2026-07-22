@@ -1,0 +1,7 @@
+services:
+  ghostlock-red-shield:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:///database.db
